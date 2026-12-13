@@ -1,0 +1,183 @@
+
+[
+  {
+    "nombre": "Dr. Martín Acosta",
+    "email": "martin.acosta@puntomed.example",
+    "contacto": "+54 379 000-0021",
+    "especialidad": "Cardiología",
+    "establecimiento": "Centro Médico Demo Costanera",
+    "coberturas": ["OSDE", "Swiss Medical", "Galeno"],
+    "particular": true
+  },
+  {
+    "nombre": "Dra. Lucía Fernández",
+    "email": "lucia.fernandez@puntomed.example",
+    "contacto": "+54 379 000-0022",
+    "especialidad": "Pediatría",
+    "establecimiento": "Clínica Demo Santa Lucía",
+    "coberturas": ["IOSCOR", "PAMI", "OSDE"],
+    "particular": false
+  },
+  {
+    "nombre": "Dra. Camila Torres",
+    "email": "camila.torres@puntomed.example",
+    "contacto": "+54 379 000-0023",
+    "especialidad": "Dermatología",
+    "establecimiento": "Centro Médico del Parque",
+    "coberturas": ["Galeno", "Medicus", "Swiss Medical"],
+    "particular": true
+  },
+  {
+    "nombre": "Dr. Nicolás Romero",
+    "email": "nicolas.romero@puntomed.example",
+    "contacto": "+54 3777 00-0024",
+    "especialidad": "Traumatología",
+    "establecimiento": "Sanatorio Demo del Litoral",
+    "coberturas": ["IOSCOR", "OSDE"],
+    "particular": true
+  },
+  {
+    "nombre": "Dra. Sofía Benítez",
+    "email": "sofia.benitez@puntomed.example",
+    "contacto": "+54 3773 00-0025",
+    "especialidad": "Ginecología",
+    "establecimiento": "Instituto Médico Mercedes",
+    "coberturas": ["Galeno", "PAMI", "Swiss Medical"],
+    "particular": false
+  },
+  {
+    "nombre": "Dr. Tomás González",
+    "email": "tomas.gonzalez@puntomed.example",
+    "contacto": "+54 3777 00-0026",
+    "especialidad": "Clínica médica",
+    "establecimiento": "Centro Médico del Sur",
+    "coberturas": ["IOSCOR", "Medicus", "OSDE"],
+    "particular": true
+  },
+  {
+    "nombre": "Dra. Martina López",
+    "email": "martina.lopez@puntomed.example",
+    "contacto": "+54 379 000-0027",
+    "especialidad": "Psicología",
+    "establecimiento": "Consultorios Médicos del Centro",
+    "coberturas": ["Galeno", "Medicus"],
+    "particular": true
+  },
+  {
+    "nombre": "Dr. Santiago Martínez",
+    "email": "santiago.martinez@puntomed.example",
+    "contacto": "+54 376 000-0028",
+    "especialidad": "Neurología",
+    "establecimiento": "Centro Demo Misionero",
+    "coberturas": ["OSDE", "Swiss Medical", "IOSCOR"],
+    "particular": false
+  },
+  {
+    "nombre": "Dra. Julieta Ramírez",
+    "email": "julieta.ramirez@puntomed.example",
+    "contacto": "+54 362 000-0029",
+    "especialidad": "Endocrinología",
+    "establecimiento": "Policlínico Demo Norte",
+    "coberturas": ["Galeno", "PAMI", "Medicus"],
+    "particular": true
+  },
+  {
+    "nombre": "Dr. Mateo Sosa",
+    "email": "mateo.sosa@puntomed.example",
+    "contacto": "+54 3756 00-0030",
+    "especialidad": "Urología",
+    "establecimiento": "Centro de Especialidades del Río",
+    "coberturas": ["IOSCOR", "OSDE", "PAMI"],
+    "particular": false
+  },
+  {
+    "nombre": "Dra. Carolina Méndez",
+    "email": "carolina.mendez@puntomed.example",
+    "contacto": "+54 379 000-0031",
+    "especialidad": "Odontología",
+    "establecimiento": "Centro Médico Demo Costanera",
+    "coberturas": ["OSDE", "Galeno", "IOSCOR"],
+    "particular": true
+  },
+  {
+    "nombre": "Dr. Federico Aguirre",
+    "email": "federico.aguirre@puntomed.example",
+    "contacto": "+54 379 000-0032",
+    "especialidad": "Oftalmología",
+    "establecimiento": "Clínica Demo Santa Lucía",
+    "coberturas": ["Swiss Medical", "PAMI"],
+    "particular": false
+  },
+  {
+    "nombre": "Dra. Paula Fernández",
+    "email": "paula.fernandez@puntomed.example",
+    "contacto": "+54 3777 00-0033",
+    "especialidad": "Cardiología",
+    "establecimiento": "Centro Médico del Sur",
+    "coberturas": ["Medicus", "OSDE", "Swiss Medical"],
+    "particular": true
+  },
+  {
+    "nombre": "Dr. Lucas Ramírez",
+    "email": "lucas.ramirez@puntomed.example",
+    "contacto": "+54 3756 00-0034",
+    "especialidad": "Clínica médica",
+    "establecimiento": "Centro de Especialidades del Río",
+    "coberturas": ["IOSCOR", "PAMI", "Galeno"],
+    "particular": false
+  },
+  {
+    "nombre": "Dra. Abril Gómez",
+    "email": "abril.gomez@puntomed.example",
+    "contacto": "+54 376 000-0035",
+    "especialidad": "Pediatría",
+    "establecimiento": "Clínica Integral Posadas",
+    "coberturas": ["OSDE", "Swiss Medical", "Medicus"],
+    "particular": true
+  },
+  {
+    "nombre": "Dr. Joaquín Herrera",
+    "email": "joaquin.herrera@puntomed.example",
+    "contacto": "+54 362 000-0036",
+    "especialidad": "Traumatología",
+    "establecimiento": "Policlínico Demo Norte",
+    "coberturas": ["IOSCOR", "Galeno"],
+    "particular": true
+  },
+  {
+    "nombre": "Dra. Milagros Castro",
+    "email": "milagros.castro@puntomed.example",
+    "contacto": "+54 3777 00-0037",
+    "especialidad": "Psicología",
+    "establecimiento": "Consultorios Demo Plaza",
+    "coberturas": ["Medicus", "Swiss Medical", "PAMI"],
+    "particular": false
+  },
+  {
+    "nombre": "Dr. Franco Silva",
+    "email": "franco.silva@puntomed.example",
+    "contacto": "+54 3777 00-0038",
+    "especialidad": "Neurología",
+    "establecimiento": "Sanatorio Demo del Litoral",
+    "coberturas": ["OSDE", "Galeno"],
+    "particular": true
+  },
+  {
+    "nombre": "Dra. Victoria Molina",
+    "email": "victoria.molina@puntomed.example",
+    "contacto": "+54 3773 00-0039",
+    "especialidad": "Ginecología",
+    "establecimiento": "Instituto Médico Mercedes",
+    "coberturas": ["IOSCOR", "Swiss Medical", "PAMI"],
+    "particular": false
+  },
+  {
+    "nombre": "Dr. Benjamín Ortiz",
+    "email": "benjamin.ortiz@puntomed.example",
+    "contacto": "+54 379 000-0040",
+    "especialidad": "Dermatología",
+    "establecimiento": "Centro Médico del Parque",
+    "coberturas": ["Medicus", "OSDE", "Galeno"],
+    "particular": true
+  }
+]

@@ -1,0 +1,43 @@
+
+[
+  {
+    "nombre": "Consultorios Médicos del Centro",
+    "localidad": "Corrientes, Corrientes",
+    "direccion": "Calle Belgrano 850",
+    "telefono": "+54 379 000-0011",
+    "email": "turnos@consultorioscentro.puntomed.example",
+    "guardia24h": false
+  },
+  {
+    "nombre": "Centro Médico del Sur",
+    "localidad": "Goya, Corrientes",
+    "direccion": "Av. Sarmiento 640",
+    "telefono": "+54 3777 00-0012",
+    "email": "info@medicosur.puntomed.example",
+    "guardia24h": false
+  },
+  {
+    "nombre": "Instituto Médico Mercedes",
+    "localidad": "Mercedes, Corrientes",
+    "direccion": "Calle San Martín 420",
+    "telefono": "+54 3773 00-0013",
+    "email": "contacto@institutomercedes.puntomed.example",
+    "guardia24h": true
+  },
+  {
+    "nombre": "Centro de Especialidades del Río",
+    "localidad": "Santo Tomé, Corrientes",
+    "direccion": "Av. de la Frontera 320",
+    "telefono": "+54 3756 00-0014",
+    "email": "",
+    "guardia24h": false
+  },
+  {
+    "nombre": "Clínica Integral Posadas",
+    "localidad": "Posadas, Misiones",
+    "direccion": "Calle Uruguay 780",
+    "telefono": "+54 376 000-0015",
+    "email": "administracion@integralposadas.puntomed.example",
+    "guardia24h": true
+  }
+]
