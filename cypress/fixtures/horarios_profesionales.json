@@ -1,0 +1,541 @@
+
+[
+{
+    "email": "camila.torres@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "09:00", "hasta": "14:00" },
+          { "desde": "17:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "17:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "lucia.fernandez@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "15:00", "hasta": "19:00" }
+        ]
+      },
+      {
+        "nombre": "Sábado",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "martin.acosta@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "desde": "09:00",
+        "hasta": "20:00"
+      },
+      {
+        "nombre": "Miércoles",
+        "desde": "09:00",
+        "hasta": "17:00"
+      },
+      {
+        "nombre": "Viernes",
+        "desde": "10:00",
+        "hasta": "20:00"
+      },
+      {
+        "nombre": "Sábado",
+        "desde": "09:00",
+        "hasta": "13:00"
+      }
+    ]
+  },
+  {
+    "email": "nicolas.romero@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "09:00", "hasta": "17:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "08:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "sofia.benitez@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" },
+          { "desde": "15:00", "hasta": "19:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Sábado",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "tomas.gonzalez@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "15:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "martina.lopez@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "08:00", "hasta": "14:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "santiago.martinez@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "08:00", "hasta": "13:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "15:00", "hasta": "19:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Sábado",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "julieta.ramirez@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "17:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "mateo.sosa@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "08:00", "hasta": "14:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "carolina.mendez@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "15:00", "hasta": "19:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "09:00", "hasta": "17:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Sábado",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "federico.aguirre@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "paula.fernandez@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "15:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "15:00", "hasta": "19:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Sábado",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "lucas.ramirez@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "09:00", "hasta": "17:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "10:00", "hasta": "14:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "abril.gomez@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" },
+          { "desde": "15:00", "hasta": "19:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "08:00", "hasta": "16:00" }
+        ]
+      },
+      {
+        "nombre": "Sábado",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "joaquin.herrera@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "15:00", "hasta": "19:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "17:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "milagros.castro@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "08:00", "hasta": "14:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "franco.silva@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      },
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Sábado",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "victoria.molina@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Martes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "17:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "08:00", "hasta": "12:00" },
+          { "desde": "15:00", "hasta": "19:00" }
+        ]
+      },
+      {
+        "nombre": "Jueves",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "email": "benjamin.ortiz@puntomed.example",
+    "dias": [
+      {
+        "nombre": "Lunes",
+        "franjas": [
+          { "desde": "08:00", "hasta": "14:00" }
+        ]
+      },
+      {
+        "nombre": "Miércoles",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" },
+          { "desde": "16:00", "hasta": "20:00" }
+        ]
+      },
+      {
+        "nombre": "Viernes",
+        "franjas": [
+          { "desde": "10:00", "hasta": "18:00" }
+        ]
+      },
+      {
+        "nombre": "Sábado",
+        "franjas": [
+          { "desde": "09:00", "hasta": "13:00" }
+        ]
+      }
+    ]
+  }
+]
